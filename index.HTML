@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kartu Identitas Mahasiswa</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f6f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background-color: white;
+      width: 320px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 20px;
+    }
+
+    .card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid #df7878;
+    }
+
+    .card h2 {
+      margin: 10px 0 5px;
+      color: #333;
+    }
+
+    .card p {
+      margin: 3px 0;
+      color: #555;
+      font-size: 15px;
+    }
+
+    .prodi {
+      color: #f58d9f;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="FotoSyera.jpg" alt="Foto Mahasiswa">
+    <h2>Nama: <span id="nama">Syera Septiani</span></h2>
+    <p>NIM: <span id="nim">256512004</span></p>
+    <p>Program Studi: <span class="prodi" id="prodi">Teknik Informatika</span></p>
+  </div>
+</body>
+</html>
